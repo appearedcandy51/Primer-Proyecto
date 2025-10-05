@@ -1,0 +1,11 @@
+import random
+
+elementos ="+-/*!&$#?=@abcdefghijklnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890"
+
+num = int(input( "Di un numero para la contraseña:"))
+
+contraseña = ""
+for i in range(num):
+    contraseña += random.choice(elementos)
+
+print(contraseña)
